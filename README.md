@@ -11,13 +11,13 @@ Before running any script, make sure they are executable:
 chmod +x scripts/backup.sh
 ```
 
-### Scripts
+## Scripts
 
 - `scripts/backup.sh`: Backs up the server data.
 - `scripts/restart.sh`: Restarts the server.
 - `scripts/watchdog.sh`: Monitors the server and automatically triggers a restart if it detects the server is down.
 
-### Cron jobs
+## Cron jobs
 
 `backup.sh` and `watchdog.sh` are intended to be run as cron jobs.  
 Example setup:
@@ -30,7 +30,7 @@ Example setup:
 */5 * * * * /path/to/scripts/watchdog.sh
 ```
 
-### Configuration
+## Configuration
 
 - `eula.txt`: Confirms acceptance of [Mojang's EULA](https://aka.ms/MinecraftEULA). Must contain `eula=true` for the server to start.
 - `user_jvm_args.txt`: JVM flag options used when starting the server.
