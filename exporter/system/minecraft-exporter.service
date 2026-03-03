@@ -1,0 +1,14 @@
+[Unit]
+Description=Minecraft Prometheus Exporter
+After=network.target
+
+[Service]
+Type=simple
+User=changeme
+WorkingDirectory=/path/to/WorkingDirectory
+ExecStart=/usr/bin/python3 /path/to/script.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
